@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+   
+
+    <h1 id="first">Eight Academy1</h1>
+    <h1 id="mango">Eight Academy2 <span>chhattarpur</span></h1>
+
+    <h2 class="second">1</h2>
+    <h2 class="second">2</h2>
+    <h2 class="second">3</h2>
+    <h2>Software Academy</h2>
+
+    <h3>Basic Computer</h3>
+    <h3>Advanced excel</h3>
+    <h3>Tally</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea molestiae, rem maxime nam nesciunt aspernatur magni facere obcaecati consequuntur deleniti soluta veritatis impedit enim incidunt provident modi blanditiis architecto distinctio inventore voluptatum quae non hic? Hic omnis inventore, natus, officiis possimus amet, quam repellendus temporibus quia voluptate repellat! Fuga et tempore delectus voluptatum, laudantium temporibus commodi maxime nostrum nam aspernatur sequi dicta incidunt earum cupiditate quasi? Exercitationem deserunt sunt accusantium harum ipsa ut ratione officia esse eum praesentium enim repellendus quidem, dolorem laudantium maxime, accusamus magnam tempore? Aliquid, repellendus dicta, exercitationem cumque voluptatem nulla temporibus magnam odit quaerat repellat ad!</p>
+
+
+    <h5>1</h5>
+    <h5>2</h5>
+    <h5>3</h5>
+    <h5>4</h5>
+    <h5> </h5>
+
+    <script>
+    console.log(document)
+
+   firstheading= document.getElementById("first");
+   console.log(firstheading)
+   firstheading.style.color="red"
+
+  let secondheading=document.getElementsByClassName("second")
+   secondheading[0].style.backgroundColor="orange"
+
+   console.log(secondheading)
+
+   selecttag=document.getElementsByTagName("h3")
+   console.log(selecttag)
+
+   selecttag[1].style.color="blue"
+
+
+   for(let i=0;i<selecttag.length;i++){
+    selecttag[i].style.backgroundColor="bisque"
+   }
+
+
+  let mangoheading=document.getElementById("mango").innerText;
+//   let mangoheading=document.getElementById("mango").innerHTML;
+   //let mangoheading=document.getElementById("mango").textContent;
+
+console.log(mangoheading)
+
+//   let a= mangoheading.innerText="phone"
+//    let b=mangoheading.innerHTML="software"
+//   let c= mangoheading.textContent="solution"
+   
+
+let mydata=["max","martin",45,33,"alex"]   
+   </script>
+</body>
+</html>

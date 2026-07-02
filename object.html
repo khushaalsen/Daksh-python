@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    
+initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let data={
+            name:"eight",
+            address:"saket",
+            id:123,
+            year:2020
+        }
+
+
+        console.log(data.name)
+        console.log(data.address)
+        console.log(data.year)
+        
+        //destructuring
+        const{name,address,id,year}=data;
+
+        console.log(name,address)
+
+
+        let myob=Object();
+        myob.stuname="raj",
+        myob.stuphone=34234,
+        myob.stuaddress="saket"
+
+
+        console.log(myob.stuname)
+        console.log(myob.stuphone)
+        console.log(myob.stuaddress)
+
+
+
+        function myfun(phonename,phonecharger,phonedata){
+            this.phonename=phonename
+            this.phonecharger=phonecharger
+            this.phonedata=phonedata
+
+
+        }
+
+        let ob=new myfun("samsung","20wat",83895)
+
+        console.log(ob.phonename)
+        console.log(ob.phonecharger)
+        console.log(ob.phonedata)
+
+
+
+
+        let mynewdata={
+            myname:"martin",
+            myroll:59554,
+            mydetails:function(){
+                let laptopname="asus"
+                console.log("this is inside mydetails fun",laptopname)
+            },
+            myresult:function(){
+                console.log(this.myname)
+            }
+        }
+        mynewdata.mydetails()
+        mynewdata.myresult()
+    </script>
+</body>
+</html>

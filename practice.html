@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let promises = new Promise((fulfilled,reject)=>{
+            let num = 3;
+            let mydata = ["daksh","mayank","criss"]
+            if(num ==3){
+                fulfilled(mydata)
+            }else{
+                reject("get error")
+            }
+        })
+        promises.then((value) =>console.log(value))
+        .catch((err)=> console.log(error))
+
+        console.log(promises)
+
+        let myapidata='https://fakestoreapi.com/products'
+        fetch(myapidata)
+            .then(res=>res.json())            
+            .then(json=>json.map((item)=>{
+                console.log(item.image)
+            }))
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=[5,4,7,8,9,4,2]
+
+    //    let result= arr.slice(0,3)
+    //    let myresult=arr.splice(1,4)
+    //    console.log(result)
+    //    console.log(myresult)
+    // console.log(arr)
+
+    // let data=arr.lastIndexOf(22)
+    // console.log(data)
+
+    let myname="eight"
+
+    let showdata=Array(myname)
+    console.log(showdata)
+
+    let newarr=[1,2,5,4,6,[8,9,6,[8,5,6,[8,5,4],7,6,8]]]
+    console.log(newarr)
+
+    let finalresult=newarr.flat(Infinity)
+    console.log(finalresult)
+
+
+
+    let rollno=[3,5,6,7,4,55,8,7]
+
+//    let finaldata=rollno.map((value,index,arr)=>{
+//      console.log(`vlaue of arr ${value} index no of arr ${index} arr is ${arr}`)
+//     })
+
+//     console.log(finaldata)
+
+
+let rolldata=rollno.map((value)=>{
+return value+10
+})
+
+
+console.log(rolldata)
+
+
+
+
+let conditiondata=rollno.filter((value)=>{
+return value>50;
+})
+
+console.log(conditiondata)
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

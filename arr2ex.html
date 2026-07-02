@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [3,4,5,6,7,8,9]
+        let result = arr.slice(1,7)
+       // let myresult = arr.splice(0,4)
+        console.log(result)
+      //  console.log(myresult)
+
+        let finaldata=arr.map((value,index,arr)=>{
+      console.log(`vlaue of arr ${value} index no of arr ${index} arr is ${arr}`)
+   })
+
+      console.log(finaldata)
+
+        let arrname = ["daksh","anshu"];
+        result = arr.concat(arrname);
+        console.log(result)
+
+        let arr1 = [1,2,3,[1,2,3,[5,6,7]]]
+        console.log(arr1)
+
+        let finalresult = arr1.flat(Infinity)
+        console.log(finalresult)
+
+        let condition = arr.filter((value) =>{ 
+        return value>2;
+        console.log(condition)
+
+        })
+   
+    </script>
+</body>
+</html>

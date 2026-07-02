@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student = {
+            name: "daksh",
+            age: 18,
+            adress: "chattarpur"
+        }
+        console.log(student.name)
+        const{name,age,adress} = student;
+        console.log(student.adress)
+
+        let mydetail=Object();
+        mydetail.studentname= "Daksh";
+        mydetail.studentage = 18;
+        mydetail.studadress = "chattarpur";
+
+
+        console.log(mydetail.stuentname)
+        console.log(mydetail.studentage)
+        console.log(mydetail.studadress)
+
+        function myfun(phonename,phonecharger,phonedata){
+            this.phonename = phonename
+            this.phonecharger = phonecharger
+            this.phonedata = phonedata
+
+        }
+        let ob=new myfun("samsung","20wat",83895)
+
+        console.log(ob.phonename)
+        console.log(ob.phonecharger)
+        console.log(ob.phonedata)
+
+        let mydata = {
+            myname: "martin",
+            myage: 18,
+            myadress: "chattarpur",
+            mydetails:function(){
+            let laptopname = "asus"
+            console.log("this is inside mydetails function",laptopname)
+
+        }
+    }
+
+            
+    </script>
+</body>
+</html>

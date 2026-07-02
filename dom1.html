@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span{
+            display:none;
+        }
+    </style>
+</head>
+<body>
+
+     <h1 id="first">Daksh</h1>
+    <h1 id="mango">South asian university <span>chhattarpur</span></h1>
+
+    <h2 class = "first">1</h2>
+    <h2 class = "second">2</h2>
+    <h3 class = "third">3</h3>
+    <h2>English academy</h2>
+
+    <h3>Max</h3>
+    <h3>advanced excel</h3>
+    <h3>java script</h3>
+    <p>hello world</p>
+    <script>
+        console.log(document)
+        firstheading = document.getElementById("first");
+        console.log(firstheading)
+        firstheading.style.colo = "red"
+
+        let secondheading = document.getElementsByClassName("second");
+        secondheading[0].style.backgroundcolo = "orange"
+        console.log(secondheading)
+
+        selecttag = document.getElementsByTagName("h3")
+        console.log(selecttag)
+
+           
+           for(let i =0;i < selecttag.length;i++){
+            selecttag[i].style.backgroundColor="bisque"
+           }
+        
+    </script>
+    
+</body>
+</html>

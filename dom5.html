@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .phone{
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        let mydata=document.createElement("h1")
+        mydata.innerText="eight academy"
+        let details=document.textContent="software academy"
+        mydata.innerHTML=details
+
+        mydata.className="box"
+        mydata.id="item"
+        mydata.title="heading"
+        mydata.setAttribute("class","phone")
+        mydata.setAttribute("id","myitem")
+        console.log(mydata)
+        // css code
+
+        mydata.style.color="red"
+
+        document.body.append(mydata)
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>first</h2>
+    <h2>second</h2>
+    <h2>third</h2>
+
+    <div class="box"><p class="newpara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet, aspernatur sit! Reiciendis, incidunt eum voluptate quisquam rerum ducimus voluptates quibusdam temporibus ratione illum aspernatur cumque distinctio deleniti, error, numquam fugit!</p></div>
+
+
+    <div class="container" id="newbox">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero cupiditate, ipsum cum ratione officiis maiores dicta adipisci alias aspernatur sint perspiciatis temporibus explicabo ad corrupti fugit placeat inventore rerum molestias.\</p>
+    </div>
+    <script>
+        let seconds = 0;
+        let timer;
+        function start(){
+            timer = setInterval(() => {
+                seconds++;
+                document.getElementById("time").textContent = seconds;
+            },1000);
+        }
+
+        function stop(){
+            clearinterval(timer);
+            seconds = 0;
+            document.getElementById("time").textContent = 0;
+        }
+
+
+        let mydata=document.querySelector("h2")
+        let box=document.querySelector(".box")
+        let para=document.querySelector(".newpara")
+        let newdata=document.querySelectorAll("h2")
+        console.log(mydata)
+
+
+        newdata.forEach((item)=>{
+            console.log(item.innerHTML)
+        })
+
+        console.log(newdata)
+
+
+        box.addEventListener("click",()=>{
+            para.style.color="red"
+        })
+
+    </script>
+</body>
+</html>
